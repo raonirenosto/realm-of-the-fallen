@@ -1,0 +1,121 @@
+{
+    "scenes": {
+        "cena1": {
+            "dialogue": [
+                { "text": "ch1.cena1.n1" },
+                { "speaker": "characters.godric", "text": "ch1.cena1.godric1" },
+                { "text": "ch1.cena1.n2" }
+            ],
+            "choices": [
+                { "text": "ch1.cena1.choice1", "next": "cena2" },
+                { "text": "ch1.cena1.choice2", "next": "cena1b" }
+            ]
+        },
+        "cena1b": {
+            "dialogue": [
+                { "text": "ch1.cena1b.n1" },
+                { "text": "ch1.cena1b.n2" },
+                { "speaker": "characters.godric", "text": "ch1.cena1b.godric1" }
+            ],
+            "choices": [
+                { "text": "ch1.cena1b.choice1", "next": "cena2" }
+            ]
+        },
+        "cena2": {
+            "dialogue": [
+                { "text": "ch1.cena2.n1" },
+                { "speaker": "characters.godric", "text": "ch1.cena2.godric1" },
+                { "text": "ch1.cena2.n2" },
+                { "text": "ch1.cena2.n3" },
+                { "text": "ch1.cena2.n4" },
+                { "text": "ch1.cena2.n5" }
+            ],
+            "choices": [
+                { "text": "ch1.cena2.choice1", "next": "cena3" }
+            ]
+        },
+        "cena3": {
+            "dialogue": [
+                { "text": "ch1.cena3.n1" },
+                { "speaker": "characters.chefe_guarda", "text": "ch1.cena3.chefe1" },
+                { "text": "ch1.cena3.n2" },
+                { "text": "ch1.cena3.n3" }
+            ],
+            "choices": [
+                { "text": "ch1.cena3.choice1", "next": "cena4_silencio" },
+                { "text": "ch1.cena3.choice2", "next": "cena4" }
+            ]
+        },
+        "cena4_silencio": {
+            "dialogue": [
+                { "text": "ch1.cena4_silencio.n1" },
+                { "text": "ch1.cena4_silencio.n2" },
+                { "text": "ch1.cena4_silencio.n3" }
+            ],
+            "choices": [
+                { "text": "ch1.cena4_silencio.choice1", "next": "cena5" }
+            ]
+        },
+        "cena4": {
+            "dialogue": [
+                { "speaker": "characters.voce", "text": "ch1.cena4.voce1" },
+                { "text": "ch1.cena4.n1" },
+                { "speaker": "characters.chefe_guarda", "text": "ch1.cena4.chefe1" }
+            ],
+            "choices": [
+                { "text": "ch1.cena4.choice1", "next": "cena4_silencio" },
+                { "text": "ch1.cena4.choice2", "next": "cena5" }
+            ]
+        },
+        "cena5": {
+            "dialogue": [
+                { "speaker": "characters.voce", "text": "ch1.cena5.voce1" },
+                { "text": "ch1.cena5.n1" },
+                { "speaker": "characters.chefe_guarda", "text": "ch1.cena5.chefe1" }
+            ],
+            "choices": [
+                { "text": "ch1.cena5.choice1", "next": "cena6" }
+            ]
+        },
+        "cena6": {
+            "dialogue": [
+                { "text": "ch1.cena6.n1" },
+                { "speaker": "characters.chefe_guarda", "text": "ch1.cena6.chefe1" },
+                { "text": "ch1.cena6.n2" },
+                { "speaker": "characters.godric", "text": "ch1.cena6.godric1" },
+                { "text": "ch1.cena6.n3" }
+            ],
+            "choices": [
+                { "text": "ch1.cena6.choice1", "next": "cena7" }
+            ]
+        },
+        "cena7": {
+            "dialogue": [
+                { "text": "ch1.cena7.n1" },
+                { "text": "ch1.cena7.n2" },
+                { "text": "ch1.cena7.n3" },
+                { "text": "ch1.cena7.n4" },
+                { "speaker": "characters.chefe_guarda", "text": "ch1.cena7.chefe1" },
+                { "text": "ch1.cena7.n5" }
+            ],
+            "choices": [
+                { "text": "ch1.cena7.choice1", "next": "cena8" },
+                { "text": "ch1.cena7.choice2", "next": "cena8_guardas" }
+            ]
+        },
+        "cena8": {
+            "dialogue": [
+                { "text": "ch1.cena8.n1" },
+                { "text": "ch1.cena8.n2" }
+            ],
+            "choices": []
+        },
+        "cena8_guardas": {
+            "dialogue": [
+                { "text": "ch1.cena8_guardas.n1" },
+                { "text": "ch1.cena8_guardas.n2" }
+            ],
+            "choices": []
+        }
+    }
+}

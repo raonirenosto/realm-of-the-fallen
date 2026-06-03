@@ -1,0 +1,84 @@
+{
+    "characters": {
+        "voce": "Você",
+        "godric": "Godric",
+        "chefe_guarda": "Chefe da Guarda"
+    },
+    "ch1": {
+        "cena1": {
+            "n1": "A luz da manhã invade o quarto pelas frestas da madeira velha.",
+            "godric1": "\"Talion! Levanta. Preciso que vá ao centro da vila buscar mantimentos.\"",
+            "n2": "A voz grave do ferreiro ecoa do andar de baixo, misturada com o som ritmado do martelo contra o metal.",
+            "choice1": "Levantar e se preparar",
+            "choice2": "Reclamar e ficar mais um pouco"
+        },
+        "cena1b": {
+            "n1": "Você puxa o cobertor sobre a cabeça, tentando roubar mais alguns minutos.",
+            "n2": "O som do martelo contra o metal se intensifica. Godric não vai deixar barato.",
+            "godric1": "\"Se não descer em um minuto, te acordo com um balde d'água!\"",
+            "choice1": "Levantar"
+        },
+        "cena2": {
+            "n1": "Você veste a camisa surrada e desce as escadas de madeira que rangem a cada passo. Godric está na forja, suor escorrendo pelo rosto marcado pelos anos.",
+            "godric1": "\"Não demore. E não se meta em confusão no caminho.\"",
+            "n2": "Você se dirige à porta. Antes que pudesse alcançar a rua, o som de cascos contra pedra corta o silêncio da manhã. Muitos cascos. Pesados. Rápidos.",
+            "n3": "Uma cavalaria surge na rua principal. A bandeira da Guarda Imperial de King Roderic tremula no vento. Armaduras negras. Lanças erguidas.",
+            "n4": "Os moradores recuam para dentro de suas casas como ratos assustados. Alguns cavaleiros desmontam e entram nas casas. Gritos começam a ecoar. Choro. Súplicas.",
+            "n5": "A porta da oficina se abre com um estrondo.",
+            "choice1": "Continuar..."
+        },
+        "cena3": {
+            "n1": "Um homem alto entra. Armadura ornamentada, diferente dos outros soldados — o Chefe da Guarda. Seu olhar varre a oficina com desprezo.",
+            "chefe1": "\"Ferreiro. Minha espada. Está pronta?\"",
+            "n2": "Godric limpa as mãos no avental e assente em silêncio. Caminha até a bancada e entrega uma lâmina embainhada — bem trabalhada, polida, afiada.",
+            "n3": "Enquanto Godric entrega a arma, o som lá fora cresce. Uma mulher grita. Uma criança chora. Corpos sendo arrastados pela terra.",
+            "choice1": "Ficar em silêncio",
+            "choice2": "Perguntar o que está acontecendo"
+        },
+        "cena4_silencio": {
+            "n1": "Você cerra os punhos em silêncio. A raiva arde por dentro, mas a razão o mantém calado.",
+            "n2": "O guarda pega a espada, examina a lâmina, e caminha até a porta sem olhar para trás.",
+            "n3": "Antes de sair, vira a cabeça. Seu olhar se fixa em você por um instante longo demais. Depois, parte.",
+            "choice1": "Continuar..."
+        },
+        "cena4": {
+            "voce1": "\"O que estão fazendo com essas pessoas?\"",
+            "n1": "Godric lança um olhar de alerta — cale-se — mas é tarde. O Chefe da Guarda para. Vira-se lentamente. Seus olhos estreitam ao encarar você.",
+            "chefe1": "\"Não é da sua conta, moleque. Agradeça por eu não te arrastar junto com os outros.\"",
+            "choice1": "Obedecer em silêncio",
+            "choice2": "Insistir"
+        },
+        "cena5": {
+            "voce1": "\"Vocês deveriam proteger essas pessoas. Não arrastá-las como cães.\"",
+            "n1": "O silêncio que segue é pesado. Godric fecha os olhos. O Chefe da Guarda para de examinar a lâmina. Seu maxilar trava. Ele se vira — devagar, perigosamente devagar.",
+            "chefe1": "\"O que disse?\"",
+            "choice1": "Continuar..."
+        },
+        "cena6": {
+            "n1": "Antes que você possa repetir, a mão enluvada do guarda agarra seu pescoço e puxa pra frente. O rosto do homem está a centímetros do seu. O hálito quente fede a vinho azedo.",
+            "chefe1": "\"Vai junto. Só pelo seu atrevimento.\"",
+            "n2": "Por instinto, você desfere um soco no rosto do guarda. A cabeça do homem vira pro lado. Sangue no lábio. Silêncio. O guarda cospe. Sorri.",
+            "godric1": "\"Por favor, senhor! Ele é jovem, não sabe o que diz. Perdoe-o, eu imploro—\"",
+            "n3": "O punho do guarda atinge Godric no rosto. O ferreiro, velho e cansado, voa para trás. Sua cabeça bate contra a parede de pedra com um som oco. Seu corpo desliza até o chão. Imóvel.",
+            "choice1": "Continuar..."
+        },
+        "cena7": {
+            "n1": "Algo acontece. Algo dentro de você acorda.",
+            "n2": "Uma ira — antiga, profunda, que não parece sua — sobe do peito como fogo negro. Seus punhos tremem. Sua visão escurece nas bordas.",
+            "n3": "O Chefe da Guarda se vira pra terminar o que começou. Agarra seu ombro. Ergue o punho. E então olha nos seus olhos.",
+            "n4": "Seus dedos afrouxam. O punho erguido hesita. O homem — que já matou dezenas sem piscar — dá um passo para trás. Algo nos seus olhos o fez sentir algo que não sentia há anos. Terror.",
+            "chefe1": "\"...Hoje é seu dia de sorte, moleque.\"",
+            "n5": "Ele pega a espada da bancada. Não olha para trás. Seus passos são rápidos demais para alguém que diz não ter medo. A porta bate. Os cascos se afastam em direção ao castelo de King Roderic.",
+            "choice1": "Correr até Godric",
+            "choice2": "Ir atrás dos guardas"
+        },
+        "cena8": {
+            "n1": "Você corre até Godric. O ferreiro está caído, imóvel. Sangue escorre de um corte na têmpora. Olhos fechados.",
+            "n2": "Mas respira — fraco, irregular. Você o segura nos braços. Suas mãos tremem."
+        },
+        "cena8_guardas": {
+            "n1": "Você dá um passo em direção à porta. A raiva queima, irracional.",
+            "n2": "Mas algo o segura — o som de uma respiração fraca atrás de você. Godric. Você para. Fecha os olhos. Volta."
+        }
+    }
+}

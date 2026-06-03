@@ -1,0 +1,101 @@
+{
+    "characters": {
+        "voce": "You",
+        "godric": "Godric",
+        "chefe_guarda": "Guard Captain"
+    },
+    "ch1": {
+        "cena1": {
+            "n1": "Morning light seeps through the cracks of old wood.",
+            "n2": "The smell of coal and hot iron fills the air.",
+            "godric1": "\"Talion! Get up, boy. Go fetch supplies from the village center.\"",
+            "choice1": "Get up and prepare",
+            "choice2": "Stay a bit longer"
+        },
+        "cena1b": {
+            "n1": "You pull the blanket over your head.",
+            "n2": "The hammer against metal gets louder.",
+            "godric1": "\"One minute or I'm waking you with a bucket of water!\"",
+            "choice1": "Get up"
+        },
+        "cena2": {
+            "n1": "You descend the stairs. The wood creaks with each step.",
+            "godric1": "\"Don't be long. And stay out of trouble.\"",
+            "n2": "You head for the door.",
+            "n3": "Hooves on stone cut through the silence. Many. Heavy. Fast.",
+            "n4": "A cavalry appears on the main road. The Imperial Guard's banner flutters.",
+            "n5": "Black armor. Raised spears.",
+            "n6": "Villagers retreat into their homes.",
+            "n7": "Screams. Crying. Pleas.",
+            "n8": "The workshop door bursts open.",
+            "choice1": "Continue..."
+        },
+        "cena3": {
+            "n1": "A tall man enters. Ornate armor. The Guard Captain.",
+            "n2": "His gaze sweeps the workshop with contempt.",
+            "chefe1": "\"Blacksmith. My sword. Is it ready?\"",
+            "n3": "Godric nods in silence and hands over a polished blade.",
+            "n4": "Outside, a woman screams. A child cries.",
+            "choice1": "Stay silent",
+            "choice2": "Ask what's happening"
+        },
+        "cena4_silencio": {
+            "n1": "You clench your fists. The rage burns, but you stay quiet.",
+            "n2": "The guard takes the sword and walks to the door.",
+            "n3": "Before leaving, his gaze fixes on you. A moment too long.",
+            "n4": "Then he's gone.",
+            "choice1": "Continue..."
+        },
+        "cena4": {
+            "voce1": "\"What are you doing to those people?\"",
+            "n1": "Godric shoots a warning look. Too late.",
+            "n2": "The Guard Captain turns. Slowly.",
+            "chefe1": "\"None of your business, brat. Be thankful I don't drag you along.\"",
+            "choice1": "Obey in silence",
+            "choice2": "Insist"
+        },
+        "cena5": {
+            "voce1": "\"You're supposed to protect these people. Not drag them like dogs.\"",
+            "n1": "Heavy silence. Godric closes his eyes.",
+            "n2": "The guard clenches his jaw. Turns slowly.",
+            "chefe1": "\"What did you say?\"",
+            "choice1": "Continue..."
+        },
+        "cena6": {
+            "n1": "The gloved hand grabs your neck. Pulls you forward.",
+            "chefe1": "\"You're coming with us. Just for your insolence.\"",
+            "n2": "By instinct, you throw a punch at his face.",
+            "n3": "Blood on his lip. The guard spits. Smiles.",
+            "godric1": "\"Please, sir! He's young, he doesn't know what he's saying!\"",
+            "n4": "The guard's fist strikes Godric.",
+            "n5": "The blacksmith flies against the wall. Slides to the floor. Motionless.",
+            "choice1": "Continue..."
+        },
+        "cena7": {
+            "n1": "Something inside you awakens.",
+            "n2": "An ancient rage rises from your chest like black fire.",
+            "n3": "Your fists tremble. Your vision darkens at the edges.",
+            "n4": "The guard grabs your shoulder. Raises his fist.",
+            "n5": "Then looks into your eyes.",
+            "n6": "His fingers loosen. The fist hesitates.",
+            "n7": "He steps back. Terror.",
+            "chefe1": "\"...Today's your lucky day, brat.\"",
+            "n8": "He grabs the sword. Doesn't look back. The door slams.",
+            "n9": "The hooves fade toward the castle.",
+            "choice1": "Run to Godric",
+            "choice2": "Go after the guards"
+        },
+        "cena8": {
+            "n1": "You rush to Godric.",
+            "n2": "Blood trickles from his temple. Eyes closed.",
+            "n3": "But he breathes. Weak. Irregular.",
+            "n4": "You hold him in your arms. Your hands tremble."
+        },
+        "cena8_guardas": {
+            "n1": "You step toward the door. The rage burns.",
+            "n2": "But something holds you back — a weak breath behind you.",
+            "n3": "Godric.",
+            "n4": "You stop. Close your eyes. Turn back."
+        }
+    }
+}
